@@ -1,7 +1,5 @@
-# OpenCPN Plugins
+# OpenCPN Plugins  -- NOT USED
 
-This repo contains the playbook which collects the various plugin manual
-parts and builds the HTML.
-
-
-All the work is now found in the main branch.
+This repository is only left for historical reasons. All  central
+sources for the plugins manual now lives in
+https://opencpn-manuals/main
